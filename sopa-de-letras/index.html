@@ -58,6 +58,7 @@ details p{font-size:19px;line-height:1.55;color:#4A5163;margin:12px 0 0}
 @keyframes nudge{0%,86%,100%{transform:rotate(0)}89%{transform:rotate(-4deg)}92%{transform:rotate(4deg)}95%{transform:rotate(-2deg)}}
 .tb b{transition:transform .2s}
 @media (prefers-reduced-motion: reduce){.kbw img,.pulse,.nudge{animation:none}}
+.hero2{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center}@media (max-width:860px){.hero2{grid-template-columns:1fr}}
 .hero{display:grid;grid-template-columns:1fr 1fr;column-gap:48px;row-gap:28px;align-items:start}.h-a{grid-column:1;grid-row:1}.h-b{grid-column:2;grid-row:1;align-self:center}.h-c{grid-column:1;grid-row:2}.h-d{grid-column:2;grid-row:2}
 @media (max-width:860px){.hero{grid-template-columns:1fr}.h-a,.h-b,.h-c,.h-d{grid-column:1;grid-row:auto}}
 .sticky{position:fixed;left:0;right:0;bottom:0;background:#2E3F82;padding:12px 16px;display:none;justify-content:center;gap:12px;z-index:9;box-shadow:0 -6px 20px rgba(0,0,0,.2)}
@@ -79,55 +80,31 @@ details p{font-size:19px;line-height:1.55;color:#4A5163;margin:12px 0 0}
 </header>
 
 <!-- HERO -->
-<section style="background:#2E3F82;color:#fff;padding:48px 0 80px">
-<div class="wrap hero">
-<div class="h-a" style="display:flex;flex-direction:column;gap:22px">
+<section style="background:#2E3F82;color:#fff;padding:48px 0 88px">
+<div class="wrap hero2">
+<div style="display:flex;flex-direction:column;gap:20px">
 <span class="pill" style="align-self:flex-start;background:#8BE04E;color:#12301A">Nuevo · Cuaderno para imprimir</span>
-<h1 class="h" style="font-size:68px;line-height:1.03">Sopa de letras <span style="color:#FFD23F">con letra grande</span></h1>
-<p style="margin:0;font-size:25px;line-height:1.45;color:#DCE2F7">¡Un ratito cada día para mantener la mente despierta! 60 sopas de letras claras y fáciles de leer, para imprimir en casa y resolver con un lápiz.</p>
-</div>
-<div class="h-b"><img class="shot" src="img/portada_2.jpg?v=2" alt="Tres páginas del cuaderno, una de cada nivel" style="border-radius:20px"></div>
-<div class="h-c" style="display:flex;flex-direction:column;gap:22px">
-<div class="promo" style="background:#fff;color:#1E2433;border-radius:20px;padding:20px 22px;display:flex;flex-direction:column;gap:12px;box-shadow:0 10px 30px rgba(0,0,0,.25)">
+<h1 class="h" style="font-size:64px;line-height:1.03">Sopa de letras <span style="color:#FFD23F">con letra grande</span></h1>
+<p style="margin:0;font-size:24px;line-height:1.45;color:#DCE2F7">60 sopas en 3 niveles para imprimir en casa y jugar solo o en familia.</p>
+<div class="promo" style="background:#fff;color:#1E2433;border-radius:20px;padding:18px 22px;display:flex;flex-direction:column;gap:12px;box-shadow:0 10px 30px rgba(0,0,0,.25)">
 <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
-<span class="pill" style="background:#E8202A;color:#fff">−50% · PRECIO DE LANZAMIENTO</span>
+<span class="h" style="font-size:56px;color:#E8202A;line-height:1">$4.90</span>
+<span class="h old" style="font-size:36px">$9.90</span>
+<span class="pill" style="background:#E8202A;color:#fff;font-size:15px">−50%</span>
 </div>
-<div style="display:flex;align-items:baseline;gap:16px;flex-wrap:wrap">
-<span class="h" style="font-size:60px;color:#E8202A;line-height:1">$4.90</span>
-<span class="h old" style="font-size:40px">$9.90</span>
-<span style="font-weight:800;font-size:19px;color:#2F9E3A">Ahorras $5</span>
-</div>
-<div style="font-weight:800;font-size:19px">Este precio es solo hasta el 31 de diciembre. Desde el 1 de enero costará $9.90.</div>
+<div style="font-weight:800;font-size:18px">Precio de lanzamiento hasta el 31 de diciembre:</div>
 <div style="display:flex;gap:8px" aria-label="Tiempo restante">
 <div class="tb"><b id="d">00</b><span>días</span></div><div class="tb"><b id="h">00</b><span>horas</span></div><div class="tb"><b id="m">00</b><span>min</span></div><div class="tb"><b id="s">00</b><span>seg</span></div>
 </div>
+<a class="btn btn-main pulse" href="https://losabes.gumroad.com/l/sopa-de-letras" data-buy style="width:100%;margin-top:6px">Comprar el cuaderno</a>
+<div style="font-size:16px;color:#4A5163;text-align:center">PDF en A4 y carta · Descarga inmediata</div>
 </div>
 <div class="after" style="display:none;align-items:baseline;gap:14px"><span class="h" style="font-size:56px;color:#fff">$9.90</span></div>
-<div style="display:flex;gap:14px;flex-wrap:wrap">
-<a class="btn btn-main pulse" href="https://losabes.gumroad.com/l/sopa-de-letras" data-buy>Comprar el cuaderno</a>
+<div style="font-size:19px;color:#DCE2F7;line-height:1.5">🎁 ¿Quieres probar primero? Descarga gratis 3 sopas:
+<a href="muestra/Sopa_de_letras_Muestra_gratis_A4_v2.pdf" download data-sample="A4" style="color:#FFD23F;font-weight:800">A4</a> ·
+<a href="muestra/Sopa_de_letras_Muestra_gratis_Carta_v2.pdf" download data-sample="carta" style="color:#FFD23F;font-weight:800">carta</a></div>
 </div>
-<div style="background:rgba(255,255,255,.1);border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;gap:12px">
-<span style="font-weight:800;font-size:19px;color:#FFD23F">Muestra gratis: 3 sopas, una de cada nivel. Descarga directa:</span>
-<div style="display:flex;gap:10px;flex-wrap:wrap">
-<a class="btn btn-yel" style="min-height:52px;font-size:19px;padding:0 24px" href="muestra/Sopa_de_letras_Muestra_gratis_A4_v2.pdf" download data-sample="A4"><span class="nudge" style="display:inline-block">🎁</span> Muestra en A4</a>
-<a class="btn btn-yel" style="min-height:52px;font-size:19px;padding:0 24px" href="muestra/Sopa_de_letras_Muestra_gratis_Carta_v2.pdf" download data-sample="carta"><span class="nudge" style="display:inline-block">🎁</span> Muestra en carta</a>
-</div>
-</div>
-<div style="display:flex;gap:14px;align-items:center;background:#FFF4D6;border:3px solid #FFD23F;border-radius:16px;padding:14px 18px;color:#3D2E00">
-<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#3D2E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg>
-<div style="display:flex;flex-direction:column;gap:2px"><span style="font-weight:900;font-size:20px">PRODUCTO DIGITAL (PDF)</span><span style="font-weight:700;font-size:18px;line-height:1.35">Lo descargas al momento en A4 y en carta y lo imprimes en casa. No se envía nada por correo.</span></div>
-</div>
-</div>
-<div class="h-d">
-<figure style="margin:0;display:flex;flex-direction:column;gap:10px">
-<div class="kbw"><img src="img/familia.jpg" alt="Una familia resolviendo juntos una sopa de letras del cuaderno"></div>
-<figcaption style="display:flex;flex-direction:column;gap:12px">
-<h2 class="h" style="font-size:38px;color:#fff">Para ti y para regalar 🎁</h2>
-<p style="margin:0;font-size:20px;line-height:1.55;color:#DCE2F7">Una sopa fácil para el nieto, una del nivel 3 para ti y otra para tu hija. Sirve para los abuelos, los padres, los hijos, los nietos que ya leen y cualquiera que disfrute de un buen pasatiempo en papel.</p>
-<p style="margin:0;font-size:20px;line-height:1.55;color:#DCE2F7">Perfecto para la sobremesa, las tardes tranquilas en casa, los viajes y las visitas de la familia.</p>
-</figcaption>
-</figure>
-</div>
+<div class="kbw" style="align-self:center"><img src="img/familia.jpg" alt="Una familia resolviendo juntos una sopa de letras del cuaderno"></div>
 </div>
 </section>
 
@@ -140,6 +117,22 @@ details p{font-size:19px;line-height:1.55;color:#4A5163;margin:12px 0 0}
 <div><div class="h" style="font-size:44px;color:#E8202A">82</div><div style="font-weight:800;font-size:18px">páginas</div></div>
 </div>
 </div>
+
+<!-- PARA TI -->
+<section style="padding-bottom:0">
+<div class="wrap grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:40px;align-items:center">
+<img class="shot" src="img/portada_1.jpg?v=2" alt="Portada del cuaderno y página Cómo jugar con los 3 niveles" style="border-radius:20px" loading="lazy">
+<div style="display:flex;flex-direction:column;gap:16px">
+<h2 class="h" style="font-size:44px;color:#2E3F82">Para ti y para regalar 🎁</h2>
+<p style="margin:0;font-size:21px;line-height:1.55;color:#4A5163">Una sopa fácil para el nieto, una del nivel 3 para ti y otra para tu hija. Sirve para los abuelos, los padres, los hijos, los nietos que ya leen y cualquiera que disfrute de un buen pasatiempo en papel.</p>
+<p style="margin:0;font-size:21px;line-height:1.55;color:#4A5163">Perfecto para la sobremesa, las tardes tranquilas en casa, los viajes y las visitas de la familia.</p>
+<div style="display:flex;gap:14px;align-items:center;background:#FFF4D6;border:3px solid #FFD23F;border-radius:16px;padding:14px 18px;color:#3D2E00">
+<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#3D2E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg>
+<div style="display:flex;flex-direction:column;gap:2px"><span style="font-weight:900;font-size:19px">PRODUCTO DIGITAL (PDF)</span><span style="font-weight:700;font-size:17px;line-height:1.35">Lo descargas al momento en A4 y en carta y lo imprimes en casa. No se envía nada por correo.</span></div>
+</div>
+</div>
+</div>
+</section>
 
 <!-- POR QUE -->
 <section>
