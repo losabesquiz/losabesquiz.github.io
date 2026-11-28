@@ -78,7 +78,13 @@ details p{font-size:19px;line-height:1.55;color:#4A5163;margin:12px 0 0}
 </div>
 <div style="display:flex;gap:14px;flex-wrap:wrap">
 <a class="btn btn-main" href="https://losabes.gumroad.com/l/sopa-de-letras" data-buy>Comprar el cuaderno</a>
-<a class="btn btn-yel" href="#muestra">Probar 3 sopas gratis</a>
+</div>
+<div style="background:rgba(255,255,255,.1);border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;gap:12px">
+<span style="font-weight:800;font-size:19px;color:#FFD23F">🎁 Muestra gratis: 3 sopas, una de cada nivel. Descarga directa:</span>
+<div style="display:flex;gap:10px;flex-wrap:wrap">
+<a class="btn btn-yel" style="min-height:52px;font-size:19px;padding:0 24px" href="muestra/Sopa_de_letras_Muestra_gratis_A4.pdf" download data-sample="A4">Muestra en A4</a>
+<a class="btn btn-yel" style="min-height:52px;font-size:19px;padding:0 24px" href="muestra/Sopa_de_letras_Muestra_gratis_Carta.pdf" download data-sample="carta">Muestra en carta</a>
+</div>
 </div>
 <div style="display:flex;gap:14px;align-items:center;background:#FFF4D6;border:3px solid #FFD23F;border-radius:16px;padding:14px 18px;color:#3D2E00">
 <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#3D2E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg>
@@ -212,7 +218,7 @@ details p{font-size:19px;line-height:1.55;color:#4A5163;margin:12px 0 0}
 </div>
 </footer>
 
-<div class="sticky"><a class="btn btn-main" href="https://losabes.gumroad.com/l/sopa-de-letras" data-buy>Comprar $4.90</a><a class="btn btn-yel" href="#muestra">Gratis</a></div>
+<div class="sticky"><a class="btn btn-main" href="https://losabes.gumroad.com/l/sopa-de-letras" data-buy>Comprar $4.90</a><a class="btn btn-yel" href="muestra/Sopa_de_letras_Muestra_gratis_A4.pdf" download data-sample="A4-sticky">Muestra gratis</a></div>
 
 <script>
 document.querySelectorAll('[data-buy]').forEach(function(a){a.addEventListener('click',function(){try{gtag('event','click_comprar',{producto:'sopa_de_letras'});}catch(e){}});});
