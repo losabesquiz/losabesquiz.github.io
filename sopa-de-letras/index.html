@@ -49,6 +49,15 @@ details[open] summary:after{content:'–'}
 details p{font-size:19px;line-height:1.55;color:#4A5163;margin:12px 0 0}
 .tb{display:flex;flex-direction:column;align-items:center;flex:1;max-width:80px;min-width:0;padding:10px 8px;border-radius:14px;background:#2E3F82;color:#fff}.tb b{font-family:'Inter Tight',sans-serif;font-weight:900;font-size:34px;line-height:1}.tb span{font-weight:800;font-size:14px}
 .old{position:relative;display:inline-block;color:#3A4150;padding:0 4px}.old:after{content:"";position:absolute;left:-2px;right:-2px;top:50%;height:3px;background:#E8202A;border-radius:2px;transform:rotate(-14deg)}
+.kbw{overflow:hidden;border-radius:20px;box-shadow:0 10px 30px rgba(30,36,51,.18)}
+.kbw img{display:block;width:100%;animation:kb 14s ease-in-out infinite alternate;transform-origin:52% 78%}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.16)}}
+.pulse{animation:pulse 2.2s ease-in-out infinite;box-shadow:0 0 0 0 rgba(232,32,42,.6)}
+@keyframes pulse{0%{transform:scale(1);box-shadow:0 0 0 0 rgba(232,32,42,.55)}50%{transform:scale(1.05);box-shadow:0 0 0 14px rgba(232,32,42,0)}100%{transform:scale(1);box-shadow:0 0 0 0 rgba(232,32,42,0)}}
+.nudge{animation:nudge 4s ease-in-out infinite}
+@keyframes nudge{0%,86%,100%{transform:rotate(0)}89%{transform:rotate(-4deg)}92%{transform:rotate(4deg)}95%{transform:rotate(-2deg)}}
+.tb b{transition:transform .2s}
+@media (prefers-reduced-motion: reduce){.kbw img,.pulse,.nudge{animation:none}}
 .sticky{position:fixed;left:0;right:0;bottom:0;background:#2E3F82;padding:12px 16px;display:none;justify-content:center;gap:12px;z-index:9;box-shadow:0 -6px 20px rgba(0,0,0,.2)}
 .sticky .btn{min-height:52px;font-size:19px;padding:0 24px}
 @media (max-width:700px){.sticky{display:flex}body{padding-bottom:80px}h1.h{font-size:44px!important}h2.h{font-size:34px!important}}
@@ -90,13 +99,13 @@ details p{font-size:19px;line-height:1.55;color:#4A5163;margin:12px 0 0}
 </div>
 <div class="after" style="display:none;align-items:baseline;gap:14px"><span class="h" style="font-size:56px;color:#fff">$9.90</span></div>
 <div style="display:flex;gap:14px;flex-wrap:wrap">
-<a class="btn btn-main" href="https://losabes.gumroad.com/l/sopa-de-letras" data-buy>Comprar el cuaderno</a>
+<a class="btn btn-main pulse" href="https://losabes.gumroad.com/l/sopa-de-letras" data-buy>Comprar el cuaderno</a>
 </div>
 <div style="background:rgba(255,255,255,.1);border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;gap:12px">
-<span style="font-weight:800;font-size:19px;color:#FFD23F">🎁 Muestra gratis: 3 sopas, una de cada nivel. Descarga directa:</span>
+<span style="font-weight:800;font-size:19px;color:#FFD23F">Muestra gratis: 3 sopas, una de cada nivel. Descarga directa:</span>
 <div style="display:flex;gap:10px;flex-wrap:wrap">
-<a class="btn btn-yel" style="min-height:52px;font-size:19px;padding:0 24px" href="muestra/Sopa_de_letras_Muestra_gratis_A4_v2.pdf" download data-sample="A4">Muestra en A4</a>
-<a class="btn btn-yel" style="min-height:52px;font-size:19px;padding:0 24px" href="muestra/Sopa_de_letras_Muestra_gratis_Carta_v2.pdf" download data-sample="carta">Muestra en carta</a>
+<a class="btn btn-yel" style="min-height:52px;font-size:19px;padding:0 24px" href="muestra/Sopa_de_letras_Muestra_gratis_A4_v2.pdf" download data-sample="A4"><span class="nudge" style="display:inline-block">🎁</span> Muestra en A4</a>
+<a class="btn btn-yel" style="min-height:52px;font-size:19px;padding:0 24px" href="muestra/Sopa_de_letras_Muestra_gratis_Carta_v2.pdf" download data-sample="carta"><span class="nudge" style="display:inline-block">🎁</span> Muestra en carta</a>
 </div>
 </div>
 <div style="display:flex;gap:14px;align-items:center;background:#FFF4D6;border:3px solid #FFD23F;border-radius:16px;padding:14px 18px;color:#3D2E00">
@@ -107,7 +116,7 @@ details p{font-size:19px;line-height:1.55;color:#4A5163;margin:12px 0 0}
 <div style="display:flex;flex-direction:column;gap:24px">
 <img class="shot" src="img/portada_1.jpg?v=2" alt="Portada del cuaderno y página Cómo jugar con los 3 niveles" style="border-radius:20px">
 <figure style="margin:0;display:flex;flex-direction:column;gap:10px">
-<img class="shot" src="img/familia.jpg" alt="Una familia resolviendo juntos una sopa de letras del cuaderno" style="border-radius:20px">
+<div class="kbw"><img src="img/familia.jpg" alt="Una familia resolviendo juntos una sopa de letras del cuaderno"></div>
 <figcaption style="display:flex;flex-direction:column;gap:12px">
 <h2 class="h" style="font-size:38px;color:#fff">Para ti y para regalar 🎁</h2>
 <p style="margin:0;font-size:20px;line-height:1.55;color:#DCE2F7">Una sopa fácil para el nieto, una del nivel 3 para ti y otra para tu hija. Sirve para los abuelos, los padres, los hijos, los nietos que ya leen y cualquiera que disfrute de un buen pasatiempo en papel.</p>
@@ -230,7 +239,7 @@ details p{font-size:19px;line-height:1.55;color:#4A5163;margin:12px 0 0}
 </div>
 </footer>
 
-<div class="sticky"><a class="btn btn-main" href="https://losabes.gumroad.com/l/sopa-de-letras" data-buy>Comprar <span class="pnow">$4.90</span></a><a class="btn btn-yel" href="muestra/Sopa_de_letras_Muestra_gratis_A4_v2.pdf" download data-sample="A4-sticky">Muestra gratis</a></div>
+<div class="sticky"><a class="btn btn-main pulse" href="https://losabes.gumroad.com/l/sopa-de-letras" data-buy>Comprar <span class="pnow">$4.90</span></a><a class="btn btn-yel" href="muestra/Sopa_de_letras_Muestra_gratis_A4_v2.pdf" download data-sample="A4-sticky">Muestra gratis</a></div>
 
 <script>
 (function(){var end=Date.parse('2027-01-01T05:59:59Z');function pad(n){return String(n).padStart(2,'0');}
